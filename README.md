@@ -8,7 +8,7 @@
 - 🔭 **Currently building:**
   - **Azerbaijan LegalTech Clinic** — Legal design & startup compliance documentation templates
   - **DigiTələbə (`digitelebe.online`)** — Freelance & educational opportunities marketplace for students
-  - **Paralegal: İlk İş** — Pixel-art legal detective simulation game built with Godot Engine
+  
 
 - 🛡️ **Research & Security Focus:**
   - Digital evidence integrity verification (SHA-256 CLI tools) aligned with **ISO/IEC 27037** standards
